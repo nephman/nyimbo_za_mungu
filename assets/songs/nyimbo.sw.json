@@ -1,0 +1,1464 @@
+[
+  {
+    "id": "S0001",
+    "number": "1",
+    "title_sw": "Musifu Mungu Kwa Baraka",
+    "title_en": "Praise God From Whom All Blessings Flow",
+    "key": "C",
+    "tags": ["sifa"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Musifu Mungu kwa baraka," },
+          { "text": "Musifu Mungu, watu wote," },
+          { "text": "Musifu Mungu, malaika," },
+          { "text": "Musifu Baba, Mwana, roho." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0002",
+    "number": "2",
+    "title_sw": "Heshima Na Sifa",
+    "title_en": "Honour and Praise",
+    "key": "G",
+    "tags": ["sifa"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Heshima na sifa kwake Baba mbinguni," },
+          { "text": "Aliyetupenda zamani na sasa." }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": "Haleluya, usifiwe! Haleluya, Amina!" },
+          { "text": "Haleluya, usifiwe! Haleluya, Amina!" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Heshima na sifa kwake Yesu Mwokozi," },
+          { "text": "Alitukufia kwa ’jili ya zambi." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Heshima na sifa kwake Roho ya nuru," },
+          { "text": "Anashuhudia Mwokozi na damu." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0003",
+    "number": "3",
+    "title_sw": "Sifu Sifu",
+    "title_en": "Praise Praise",
+    "key": "G",
+    "tags": ["Sifu"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Sifu! Sifu! Yesu Mwokozi wa watu" },
+          { "text": "Imba kutangaza mapendo yake!" },
+          { "text": "Malaika vile, mulete heshima" },
+          { "text": "Jina lake kweli ni takatifu!" },
+          { "text": "Bwana Yesu anatulinda sana," },
+          { "text": "Kama Muchungaji anatubeba." }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": "Sifu! Sifu! Yesu Mwokozi wa watu!" },
+          { "text": "Sifu! Sifu! Imba ukubwa wake." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Sifu! Sifu! Yesu Mwokozi wa watu" },
+          { "text": "Kwa makosa alitukufilia;" },
+          { "text": "Kristo, Mwamba, matumaini ya roho" },
+          { "text": "Alitukomboa na damu yake." },
+          { "text": "Imba sifa kwake aliyeteswa," },
+          { "text": "Kwa kutuonyesha mapendo yake." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Sifu! Sifu! Yesu Mwokozi wa watu!" },
+          { "text": "Kule mbingu wanamwimbia sifa;" },
+          { "text": "Yesu Kristo, mwenye kushinda daima," },
+          { "text": "Ni Mufalme, Nabii, Kuhani wetu." },
+          { "text": "Atakuja kwa kutawala hapa," },
+          { "text": "Yesu mwenye enzi na utukufu." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0004",
+    "number": "4",
+    "title_sw": "Tunaimba Sasa Nyimbo Kwake Yesu",
+    "title_en": "We Now Sing Songs to Jesus",
+    "key": "C",
+    "tags": ["tunaimba", "yesu"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Tunaimba sasa nyimbo kwake Yesu," },
+          { "text": "Nyimbo za furaha, nyimbo za wokovu;" },
+          { "text": "Yesu Mukombozi, Mwana wake Mungu," },
+          { "text": "Ni Mwokozi wetu, na tunamwabudu." }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": "Kazi zake zote zinatengeneza;" },
+          { "text": "Kule kwake mbingu atatupokea." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Watu wa zamani walimuchukia," },
+          { "text": "Walimushtaki, na walimpiga;" },
+          { "text": "Ju-u ya Kalvari walimutundika," },
+          { "text": "Yesu alikufa kwa kutuokoa." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Ndani ya kaburi alilala kimya," },
+          { "text": "Hakubaki pale, alifufuliwa;" },
+          { "text": "Alikwenda ju-u kwake, Mungu Baba," },
+          { "text": "Atarudi tena kwa kutukamata." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Kwa maisha yetu hapa kwa dunia," },
+          { "text": "Yesu anachunga, anatuombea," },
+          { "text": "Kwa wakati wote anatusaidia," },
+          { "text": "Tumusifu sana, tumufurahie!" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0005",
+    "number": "5",
+    "title_sw": "Mungu Mutakatifu",
+    "title_en": "Holy God",
+    "key": "F",
+    "tags": ["mungu", "mutakatifu"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Mungu Mutakatifu, Mungu Mwenyezi," },
+          { "text": "Tunakuiimbia nyimbo, tutakuabudu;" },
+          { "text": "Baba, Mwana, Roho, wote ni mumoja," },
+          { "text": "Mutakatifu, ndiye wewe tu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Mungu Mutakatifu, tunakusifu," },
+          { "text": "Jeshi la mbinguni wanatoa taji zao;" },
+          { "text": "Malaika wote wanakwabudu," },
+          { "text": "Mwanzo na mwisho, ndiwe wewe tu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Mungu Mutakatifu, unafunikwa," },
+          { "text": "Macho ya wenye makosa yasikutazame;" },
+          { "text": "Wewe peke yako ni Mutakatifu," },
+          { "text": "Mukamilifu, ndiwe wewe tu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Mungu Mutakatifu, Mungu Mwenyezi," },
+          { "text": "Kazi ya mikono yako inakutukuza;" },
+          { "text": "Wewe mwenye nguvu, Mungu wa Mapendo," },
+          { "text": "Mwenye rehema, ndiwe wewe tu." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0006",
+    "number": "6",
+    "title_sw": "Kuja, Mufalme Wetu",
+    "title_en": "Come, Our King",
+    "key": "G",
+    "tags": ["kuja", "mufalme"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Kuja, Mufalme wetu, tunakusifu sana, tuna-abudu;" },
+          { "text": "Ee, utukufu kwako, wewe ni Mushindaji," },
+          { "text": "Ututawale sisi, Mungu Mwenyezi!" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Kuja, Mwokozi Yesu, ili utubariki, tunakuomba;" },
+          { "text": "Utusaidie sisi, utushindishe vile," },
+          { "text": "Tuwe watakatifu, tukupendeze." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Roho Mutakatifu, jaza mioyo yetu, utuongoze;" },
+          { "text": "Ututawale wote tusikuasi kamwe," },
+          { "text": "Una uwezo mwingi, Roho wa Mungu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Mungu Muju-u wa wote, tatu katika moja, tunakusifu;" },
+          { "text": "Tuta-abudu kule kukutukuza vile," },
+          { "text": "Tutakapokuona kwako mbinguni." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0007",
+    "number": "7",
+    "title_sw": "Tusifu Jina Lake Yesu",
+    "title_en": "Praise the Name of Jesus",
+    "key": "C",
+    "tags": ["tusifu", "yesu"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Tusifu jina lake Yesu, sisi watu wake;" },
+          { "text": ":: Na taji tumuvike yeye Bwana na Mufalme ::" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Wachaguliwa wake sisi, tuliokolewa" },
+          { "text": ":: Kwa njia ya ne-ema yake, Bwana na Mufalme ::" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Kwa kila lugha na kabila katika dunia," },
+          { "text": ":: Wazidi kutukuza Yesu Bwana na Mufalme ::" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Na mbele yake sisi sote tuanguke chini," },
+          { "text": ":: Tuiimbe sifa kwake Yesu Bwana na Mufalme ::" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0008",
+    "number": "8",
+    "title_sw": "Mutazame Utukufu wa Mwokozi",
+    "title_en": "Behold the Glory of the Saviour",
+    "key": "F",
+    "tags": ["mutazame", "mwokozi"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Mutazame utukufu wa Mwokozi wetu Yesu;" },
+          { "text": "Alibeba taabu kubwa, naye alishinda kufa." },
+          { "text": "Tia taji, tia taji!" },
+          { "text": "Yeye Mushindaji kweli! Yeye Mushindaji kweli!" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Mumuvike Kristo taji, nyara zake ndizo nyingi;" },
+          { "text": "Mwenye nguvu na mamlaka, sifa kwake kule mbingu." },
+          { "text": "Tia taji, tia taji!" },
+          { "text": "Kwa Mwokozi na Mufalme! Kwa Mwokozi na Mufalme!" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Wenye zambi kwa zihaka walimuvalisha taji;" },
+          { "text": "Watu wake kwa mapendo wanamutukuza sana." },
+          { "text": "Tia taji, tia taji!" },
+          { "text": "Sifa yake mutangaze! Sifa yake mutangaze!" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Shangwe kubwa kumwimbia nyimbo za kumutukuza;" },
+          { "text": "Yesu kwa pahali pake, utukufu uwe wake." },
+          { "text": "Tia taji, tia taji!" },
+          { "text": "Kristo, Bwana na Mufalme! Kristo, Bwana na Mufalme!" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0009",
+    "number": "9",
+    "title_sw": "Furaha Kubwa Kutangaza Sifa",
+    "title_en": "Great Joy to Proclaim Praise",
+    "key": "G",
+    "tags": ["furaha", "sifa"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Furaha kubwa kutangaza sifa ya Mwokozi," },
+          { "text": "Na utukufu wa Mufalme, ndiye Mungu wangu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Ee Bwana wangu na Mufalme, usaide sasa" },
+          { "text": "Pahali pote nitangaze sifa yako kubwa." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Ee Yesu, jina tamu sana kupunguza woga," },
+          { "text": "Ni dawa kwa wenye makosa kuponyesha roho." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Watumwa wa makosa Yesu anawafungua;" },
+          { "text": "Na damu yake inafaa kwa kuniosha mimi." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 5",
+        "lines": [
+          { "text": "Wanaokombolewa wote, muheshimu Bwana," },
+          { "text": "Na mutangaze pa’li pote Yesu ni Mwokozi." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0010",
+    "number": "10",
+    "title_sw": "Nitaimba Na Kusifu",
+    "title_en": "I Will Sing and Praise",
+    "key": "C",
+    "tags": ["nitaimba", "kusifu"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Nitaimba na kusifu Yesu Kristo Mukombozi;" },
+          { "text": "Aliacha utukufu, alikufa kwa Kalvari." }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": "Nitaimba na kusifu Yesu Kristo Mukombozi;" },
+          { "text": "Imba na watakatifu wenye kukutana kwake." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Nilikuwa mupotevu, Yesu alinitafuta;" },
+          { "text": "Ali-ita na mapendo, alinirudisha kwake." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Hata mimi ni zaifu, Yesu aliniokoa;" },
+          { "text": "Yeye Kiongozi wangu anachunga kila siku." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Atachunga hata mwisho, atanipeleka kwake;" },
+          { "text": "Pale nitamutukuza kwa uzuri wake wote." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0011",
+    "number": "11",
+    "title_sw": "Ninafikili, Mungu Baba Wangu",
+    "title_en": "I Consider, My God My Father",
+    "key": "C",
+    "tags": ["ninafikili", "mungu"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Ninafikili, Mungu Baba wangu," },
+          { "text": "Viumbe vyote ulivyoviumba" },
+          { "text": "Vinaonyesha nguvu yako nyingi" },
+          { "text": "Pahali pote pa dunia hi-i." }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": ":: Ninakusifu, Mungu na Mwokozi," },
+          { "text": "Wewe mukubwa, wewe mukubwa ::" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Ninatazama miti na maua," },
+          { "text": "Ninasikia ndege za peponi," },
+          { "text": "Vilima na bahari kubwa vile" },
+          { "text": "Zinaonyesha nguvu yako, Mungu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Ninafikili, Mungu, ulituma" },
+          { "text": "Mutoto wako kufa kwa Kalvari," },
+          { "text": "Na damu yake inatoa zambi;" },
+          { "text": "Ninashangaa kuona pendo lile!" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Yesu Mwokozi atarudi tena" },
+          { "text": "Kunipeleka kwako, Mungu wangu;" },
+          { "text": "Nitafurahi, nitakushukuru," },
+          { "text": "Kukutukuza kwa ukubwa wako." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0012",
+    "number": "12",
+    "title_sw": "Tunataka Kupa Kwako Sifa",
+    "title_en": "We Want to Give You Praise",
+    "key": "C",
+    "tags": ["tunataka", "sifa"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Tunataka kupa kwako sifa na heshima zetu," },
+          { "text": "Yesu ndiwe Kimbilio wetu sisi wenye zambi." }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": "Tunakusifu wewe sasa na kwa milele," },
+          { "text": "Tunaheshimu jina lako zuri;" },
+          { "text": "Tunakusifu wewe sasa na kwa milele," },
+          { "text": "Kwa pendo lako kubwa kwetu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Ulilipa ukombozi, na uzima unatupa;" },
+          { "text": "Ndani yako ni wokovu na taraja na salama." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Tutaimba na furaha na watakatifu wote," },
+          { "text": "\"Wewe tu unastahili kupokea sifa yetu.\"" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0013",
+    "number": "13",
+    "title_sw": "Musingi Wa Kanisa",
+    "title_en": "The Foundation of the Church",
+    "key": "C",
+    "tags": ["musingi", "kanisa"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Musingi wa kanisa ni Kristo, Bwana yake," },
+          { "text": "Aliliumba vile kwa utukufu wake;" },
+          { "text": "Na alilitafuta kutoka kwake mbingu," },
+          { "text": "Na alilinunua na damu yake safi." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Kutoka makabila kanisa liko moja," },
+          { "text": "Na Bwana ni mumoja, ni Bwana wa Kanisa." },
+          { "text": "Wokovu ni mumoja kwa watu wa dunia," },
+          { "text": "Taraja vile moja, taraja ya mbinguni." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Katika taabu nyingi, mateso duniani," },
+          { "text": "Kanisa linangoja salama ya milele;" },
+          { "text": "Litakapowashinda adui na Shetani," },
+          { "text": "Litapumzika mbingu pamoja na Mwokozi." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0014",
+    "number": "14",
+    "title_sw": "Sifa Kwa Bwana, Mwenyezi",
+    "title_en": "Praise to the Lord, the Almighty",
+    "key": "C",
+    "tags": ["sifa", "bwana"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Sifa kwa Bwana, Mwenyezi, Mufalme, Na Mwumba;" },
+          { "text": "Ee nafsi yangu, usifu Mwokozi daima." },
+          { "text": "Wasikiaji, mukaribie Mwokozi," },
+          { "text": "Muje, tusifu pamoja." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Sifa kwa Bwana anayetawala na haki," },
+          { "text": "Mwenye kulinda na mwenye upole na pendo;" },
+          { "text": "Amekujibu mara kwa mara maombi," },
+          { "text": "Kukubariki zaidi." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Sifa kwa Bwana aliyeku-umba na ’kili;" },
+          { "text": "Na ananyosha mukono kwa kukuongoza;" },
+          { "text": "Saa ya huzuni yeye anakufariji," },
+          { "text": "Ukifichama kwa Bwana." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Sifa kwa Bwana, nisifu na moyo wa shangwe;" },
+          { "text": "Mbele ya Mungu tufike kuleta asante;" },
+          { "text": "Acha sauti za watu wake wapenzi" },
+          { "text": "Kumutukuza milele." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0015",
+    "number": "15",
+    "title_sw": "Ninashanga-a Kabisa",
+    "title_en": "I Am Completely Amazed",
+    "key": "C",
+    "tags": ["ninashanga-a", "ajabu"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Ninashanga-a kabisa kwa pendo la Bwana Yesu," },
+          { "text": "Sababu alinipenda, na mimi mwenye uchafu." }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": "Ajabu tu, ajabu tu, wimbo wangu kwa milele ;" },
+          { "text": "Ajabu tu, ajabu tu, pendo la Mwokozi kwami." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Kwami Mwokozi shambani alinyenyekea Mungu;" },
+          { "text": "Na jasho kama matone ya damu ilianguka." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Na malaika wa Mungu walikaribia Yesu" },
+          { "text": "Kumufariji kwa taabu aliyoipata kwami." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Aliyabeba makosa niliyoyafanya yote," },
+          { "text": "Na alikufa kwa muti kwa kunilipia deni." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 5",
+        "lines": [
+          { "text": "Nitakapofika kwake, milele nitamusifu" },
+          { "text": "Kwa pendo lake Mwokozi aliyenikufilia." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0016",
+    "number": "16",
+    "title_sw": "Niliposikia Yesu Aki-ita",
+    "title_en": "When I Heard Jesus Calling",
+    "key": "C",
+    "tags": ["niliposikia", "yesu"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Niliposikia Yesu aki-ita nimwamini," },
+          { "text": "Nilijibu, “Bwana Yesu, ninataka kuwa wako.”" }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": "Nitasifu Bwana Yesu, alikufa kwa makosa;" },
+          { "text": "Tutukuze jina lake, damu yake inatusafisha." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Njia ya Mungu ni diki, majaribu yanazidi;" },
+          { "text": "Nita-acha zambi zote, nitafuata Yesu pekee." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Heri jina lake Yesu, alinipokea mimi," },
+          { "text": "Alinisamehe zambi na kuosha moyo wangu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Utukufu kwake Baba, utukufu kwake Mwana," },
+          { "text": "Utukufu kwake Roho, wao watatu ni mumoja." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0017",
+    "number": "17",
+    "title_sw": "Vika Mwokozi Taji",
+    "title_en": "Crown the Saviour",
+    "key": "C",
+    "tags": ["vika", "mwokozi"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Vika Mwokozi taji, Kondo-o na Mufalme," },
+          { "text": "Majeshi yote ya mbinguni wanasifu sana!" },
+          { "text": "Ee nafsi yangu, sifu aliyekukufia," },
+          { "text": "Mufalme wako, Bwana kwa milele na milele." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Vika Mwokozi taji, ni Bwana wa mapendo," },
+          { "text": "Vidonda vyake utazame kwa mikono yake." },
+          { "text": "Ni neema kubwa sana kwa watu wa makosa," },
+          { "text": "Ee tunashangilia sana, tunamutukuza." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Vika Mwokozi taji, ni Bwana wa uzima," },
+          { "text": "Aliyetoka kaburini, aliyefufuka." },
+          { "text": "Tunamwimbia sifa kwake aliyekufa" },
+          { "text": "Kutuletea ukombozi, yuko hai milele." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Vika Mwokozi taji, ni Bwana wa mbinguni," },
+          { "text": "Aliyetuma Roho kwetu toka Baba Mungu." },
+          { "text": "Tutoe sifa kwako uliyetukufia;" },
+          { "text": "Ee Bwana wetu, utukuzwe sasa na milele." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0018",
+    "number": "18",
+    "title_sw": "Tusifu Mungu Wa Mbinguni",
+    "title_en": "Let Us Praise the God of Heaven",
+    "key": "C",
+    "tags": ["tusifu", "mungu"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Tusifu Mungu wa mbinguni, mwenye utukufu," },
+          { "text": "Aliyetuma Mwana wake kwa kutuokoa." }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": ":: Heri jina lake, heri jina lake," },
+          { "text": "Heri jina la Yesu Bwana::" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Ni ju-u ya majina yote, linakuzwa sana;" },
+          { "text": "Na malaika wanaabudu mwenye nguvu yote." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Mwokozi na Rafiki wetu alitukomboa;" },
+          { "text": "Shauri la wokovu wetu Mungu alitoa." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Ni Mwana wa Mufalme na Mukubwa wa salama;" },
+          { "text": "Atatawala kwa milele, Bwana na Mushinda." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0019",
+    "number": "19",
+    "title_sw": "Napenda Kuimbia Bwana Sifa",
+    "title_en": "I Love to Sing the Lord’s Praise",
+    "key": "C",
+    "tags": ["napenda", "kuimbia"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Napenda kuimbia Bwana sifa, Nimekombolewa!" },
+          { "text": "Ni wimbo ju-u ya Mwokozi wangu, Nimekombolewa!" }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": "Tangu nilikombolewa," },
+          { "text": "Tangu nilikombolewa ninasifu jina lake!" },
+          { "text": "Tangu nilikombolewa ninasifu jina la Mwokozi !" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Ninafurahi sana kwa Mwokozi, Nimekombolewa !" },
+          { "text": "Nataka sana kumutumikia, Nimekombolewa !" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Najua kweli mimi mwana Wake, Nimekombolewa !" },
+          { "text": "Nitamutegemea sikuzote, Nimekombolea !" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Na nitaka-a kwa milele kwake, Nimekombolewa!" },
+          { "text": "Kumutukuza, kumusifu yeye, Nimekombolewa !" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0020",
+    "number": "20",
+    "title_sw": "Ee Siku Ya Pumziko",
+    "title_en": "O Day of Rest",
+    "key": "C",
+    "tags": ["ee", "siku"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Ee siku ya pumziko na siku ya furaha," },
+          { "text": "Na siku kusahau mateso ya dunia;" },
+          { "text": "Ni siku yake Bwana, Mwenyezi wa mbinguni," },
+          { "text": "Ni siku takatifu kusifu Mungu wetu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Kwa siku hii zamani ilitokea nuru," },
+          { "text": "Na siku hii Mwokozi alifufuka vile;" },
+          { "text": "Hii siku vile Roho wa Mungu alifika," },
+          { "text": "Na hivi mara tatu ni siku kubwa sana." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Na leo duniani katika inchi zote" },
+          { "text": "Waamini wanaitwa kusifu Mungu wao;" },
+          { "text": "Tunakusanywa vile kwa jina lake Bwana," },
+          { "text": "Na kuabudu Mungu na kusikia Neno." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Chakula tunapata kwa roho zetu leo," },
+          { "text": "Na vile raha tamu kutoka Mungu Baba." },
+          { "text": "Heshima iwe sana kwa Baba na kwa Mwana," },
+          { "text": "Na Roho ’takatifu; watatu ni mumoja." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0021",
+    "number": "21",
+    "title_sw": "Hata Juma Hili, Bwana",
+    "title_en": "This Week Also, Lord",
+    "key": "C",
+    "tags": ["hata", "hata", "kuja"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Hata juma hili, Bwana, umechunga watu wako;" },
+          { "text": "Hivi leo tuko hapa kuingia nyumba yako." },
+          { "text": ":: Kuja,Bwana ,kubariki, kwani tunakungojea::" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Sasa tunaomba, Mungu, usamehe zambi zetu," },
+          { "text": "Na uoshe roho zetu  tuwe safi mbele yako." },
+          { "text": "::Tupumzike ndani yako toka mambo ya dunia::" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Tunakuja kukusifu, kweli wewe ni karibu;" },
+          { "text": "Tunataka kutazama utukufu wako, Bwana." },
+          { "text": "::Hivi tuna hamu sana kuingia kwako mbingu::" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Tuma Neno lako, Mungu, kufundisha watu leo," },
+          { "text": "Wapotevu wa-amini na kuacha zambi zao." },
+          { "text": "::Hivi tukutane, Bwana, hata utakaporudi ::" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0022",
+    "number": "22",
+    "title_sw": "Ee Bwana, Tunasifu Mapendo Yako",
+    "title_en": "O Lord, We Praise Your Love",
+    "key": "C",
+    "tags": ["ee", "ee", "tunasifu"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Ee Bwana, tunasifu mapendo yako sana," },
+          { "text": "Tunashanga-a kweli, tunapokutazama;" },
+          { "text": "Kwa sisi ulikuja kwa kutukufilia," },
+          { "text": "Tupate usamehe, tufike kwako mbingu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Taraja yetu iko kufika kwako, Bwana," },
+          { "text": "Na kutazama uso waliou-umiza;" },
+          { "text": "Faraja ya mioyo na sifa ya midomo" },
+          { "text": "Katika majaribu, furaha na salama." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Mwokozi wetu Yesu, pokea shukurani." },
+          { "text": "Uliyevumilia makosa, haya vile;" },
+          { "text": "Na sasa unangoja kutufikisha kwako;" },
+          { "text": "Unastahili kweli kupata utukufu." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0023",
+    "number": "23",
+    "title_sw": "Damu ya Kristo Imeniokoa",
+    "title_en": "The Blood of Christ Has Saved Me",
+    "key": "C",
+    "tags": ["damu", "damu", "sifa"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Damu ya Kristo imeniokoa," },
+          { "text": "Na nimezaliwa mwenye roho mypa;" },
+          { "text": "Ee sifa kwa Baba na sifa kwa Mwana," },
+          { "text": "Damu ya Kristo imeniokoa." }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": "Sifa! Sifa! Mwokozi amenisamehe makosa!" },
+          { "text": "Sifa! Sifa! Kwani damu ya Kristo imeniokoa!" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Damu ya Kristo imeniokoa," },
+          { "text": "Furaha mbinguni kwa kazi ya Bwana!" },
+          { "text": "Mutoto wa Baba, na vile muriti," },
+          { "text": "Damu ya Kristo imeniokoa!" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Damu ya Kristo imeniokoa," },
+          { "text": "Na Baba alinisamehe makosa;" },
+          { "text": "Ee bei ya damani ni kufa kwa Bwana;" },
+          { "text": "Damu ya Kristo imeniokoa!" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Damu ya Kristo imeniokoa," },
+          { "text": "Utatu wa Mungu wapate heshima;" },
+          { "text": "Ee sifa kwa Baba na Mwana na Roho," },
+          { "text": "Damu ya Kristo imeniokoa!" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0024",
+    "number": "24",
+    "title_sw": "Mwokozi Alitukufia",
+    "title_en": "The Saviour Died for Us",
+    "key": "C",
+    "tags": ["mwokozi", "mwokozi", "ee"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Mwokozi alitukufia, Mwokozi mukubwa!" },
+          { "text": "Kwa damu tumeokolewa, Mwokozi mukubwa!" }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": "Ee Mwokozi mukubwa ni Yesu, ni Yesu ;" },
+          { "text": "Ee Mwokozi Mukubwa ni Yesu Mupendwa." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Nasifu Yesu kwa wokovu, Mwokozi mukubwa !" },
+          { "text": "Na upatano naye Mungu, Mwokozi mukubwa !" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Amesafisha moyo wangu, Mwokozi mukubwa!" },
+          { "text": "Na sasa ananitawala, Mwokozi Mukubwa!" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Anatembea nami sasa, Mwokozi mukubwa!" },
+          { "text": "Ananichunga na salama, Mwokozi mukubwa!" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0025",
+    "number": "25",
+    "title_sw": "Tunasifu Bwana Yesu",
+    "title_en": "We Praise the Lord Jesus",
+    "key": "C",
+    "tags": ["tunasifu", "tunasifu", "bwana"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Tunasifu Bwana Yesu kwa furaha na kwa nguvu;" },
+          { "text": "Tukijua deni yetu, tujitoe kwake." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Tunakvkwa na silaha kupigana na Shetani;" },
+          { "text": "Kwa imani tunaweza kumushinda kweli." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Tumutegeme-e sana, yeye tu ni mwaminifu;" },
+          { "text": "Kweli kitu hakiwezi kututenga naye." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Bwana, utuchunge kwako kwa imani na mapendo" },
+          { "text": "Hata siku ya kuona utukufu wako." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 5",
+        "lines": [
+          { "text": "Tutakuwa pale kwako, tutapata sura yako," },
+          { "text": "Vitu tusivyoona bado tutavipokea." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0026",
+    "number": "26",
+    "title_sw": "Yesu, Mwanzo wa Uzima",
+    "title_en": "Jesus, Author of Life",
+    "key": "C",
+    "tags": ["yesu", "yesu", "mashukuru"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Yesu, Mwanzo wa uzima, tunaishi kwako, Bwana;" },
+          { "text": "Ulishinda Diabolo, haya, woga, vile kufa." },
+          { "text": "Ulipita kwa mateso kwa kuturudisha kwako;" },
+          { "text": ":: Mashukuru elfu elfu yawe kwako kwa milele::" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Bwana Yesu, ulipata fimbo na kuzarauliwa;" },
+          { "text": "Wewe Bwana wa wabwana, walikuvalisha miiba;" },
+          { "text": "Wewe ulituokowa kwa vifungo vya makosa;" },
+          { "text": "::Mashukuru elfu elfu kwako, Bwana na Mwokozi::" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Walitia haya nyingi ju-u yako, Ee Mwokozi;" },
+          { "text": "Ulitubebea yote kwa kuleta ukombozi." },
+          { "text": "Kwa uchungu wako, Bwana, tunaweza kuokoka;" },
+          { "text": "::Mashukuru elfu elfu kwako, Bwana na Mwokozi::" }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Sifa ya mioyo yetu tunakupa, Bwana Yesu," },
+          { "text": "Kwa mateso na mauti uliyopokea yote." },
+          { "text": "Ulidumu kwa huzuni kwa kutupatia raha;" },
+          { "text": "::Kwa milele tutaimba mashukuru kwako, Bwana::" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0027",
+    "number": "27",
+    "title_sw": "Ninaheshimu Yesu Kristo",
+    "title_en": "I Honour Jesus Christ",
+    "key": "C",
+    "tags": ["ninaheshimu", "ninaheshimu", "yesu"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Ninaheshimu Yesu Kristo kwa uzuri wake;" },
+          { "text": "Mwenye kuva-a taji njema kwa kiti cha ufalme," },
+          { "text": "Kwa kiti cha ufalme." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Na hatuwezi kumufananisha na mwingine;" },
+          { "text": "Anawapita na uzuri watakatifu wote," },
+          { "text": "Watakatifu wote." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Aliniona nikizama ndani ya makosa," },
+          { "text": "Na alinikomboa mimi kwa musalaba wake," },
+          { "text": "Kwa musalaba wake." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Uzima na furaha yote ananipa bule," },
+          { "text": "Na ananishindisha sana kwa zambi na kaburi," },
+          { "text": "Kwa zambi na kaburi." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 5",
+        "lines": [
+          { "text": "Sababu ananionyesha hivi pendo lake;" },
+          { "text": "Maisha yangu yote pia nitayatoa kwake," },
+          { "text": "Nitayatoa kwake." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0028",
+    "number": "28",
+    "title_sw": "Tunakushukuru, Mungu",
+    "title_en": "We Thank You, God",
+    "key": "C",
+    "tags": ["tunakushukuru", "tunakushukuru", "mungu"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Tunakushukuru, Mungu, kwa Mwokozi wetu Yesu," },
+          { "text": "Na kwa kila neno jema tunalopokea kwako," },
+          { "text": "Kwa mashamba na mavuno, jua, mvua, na chakula;" },
+          { "text": "Tunakushukuru sana kwa salama toka mbingu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Tunakushukuru vile kwa ruhusa ya kuomba," },
+          { "text": "Na asante kwa uwezo wa kushinda majaribu," },
+          { "text": "Kwa ubaya, kwa uzuri, kwa faraja yako tamu," },
+          { "text": "Na kwa neema bora kwetu, kwa mapendo yako, Mungu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Tunakushukuru sana kwa baraka zako zote," },
+          { "text": "Na kwa nyumba zetu vile, na jama-a, na rafiki," },
+          { "text": "Kwa huzuni, kwa furaha, kwa salama nawe, Mungu;" },
+          { "text": "Tunakushukuru sasa kwa taraja ya milele." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0029",
+    "number": "29",
+    "title_sw": "Ee Mungu Baba, Ninakutukuza",
+    "title_en": "O God the Father, I Glorify You",
+    "key": "C",
+    "tags": ["ee", "ee", "ee"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Ee Mungu Baba, ninakutukuza," },
+          { "text": "Uaminifu wako ni mukubwa," },
+          { "text": "Huruma zako hazitapugunka," },
+          { "text": "Hutageuka hata kwa milele." }
+        ]
+      },
+      {
+        "type": "chorus",
+        "label": "Kwaya",
+        "lines": [
+          { "text": "Ee wewe Mungu wangu, ni mwaminifu kweli," },
+          { "text": "Siku kwa siku unanibariki:" },
+          { "text": "Vyote ninavyo uliniletea." },
+          { "text": "Uaminifu mukubwa wa Mungu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Jua na mvua na mwezi na nyota," },
+          { "text": "Bonde, milima, mashamba na mito," },
+          { "text": "Yote inashuhudia pamoja" },
+          { "text": "Uaminifu wa Mungu Mwenyezi." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Ulisamehe uovu na zambi," },
+          { "text": "Na ulinipa salama rohoni;" },
+          { "text": "Wewe mwenyewe unaniongoza," },
+          { "text": "Shangwe ya kweli unaniletea." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Mimi zaifu, unanipa nguvu;" },
+          { "text": "Moyoni mwangu taraja ni tamu;" },
+          { "text": "Siku kwa  siku baraka ni nyingi." },
+          { "text": "Elfu na elfu unanimwangia." }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "S0030",
+    "number": "30",
+    "title_sw": "Abudu Mufalme",
+    "title_en": "Worship the King",
+    "key": "C",
+    "tags": ["abudu", "abudu", "mufalme"],
+    "sections": [
+      {
+        "type": "verse",
+        "label": "Ubeti 1",
+        "lines": [
+          { "text": "Abudu Mufalme, mwenye utukufu," },
+          { "text": "Kwa nyimbo tangaza mapendo wa Mungu;" },
+          { "text": "Ni Mwumba, Mwokozi, Rafiki, Mulinzi;" },
+          { "text": "Tusifu uzuri wa Mungu Mwenyezi." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 2",
+        "lines": [
+          { "text": "Mwenye nguvu nyingi, mwenye neema vile," },
+          { "text": "Mwenye kufunikwa kwa macho ya watu." },
+          { "text": "Ni Mungu muju-u, ni Mungu wa nuru;" },
+          { "text": "Inama kusifu na kumushukuru." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 3",
+        "lines": [
+          { "text": "Mapendo ya Mungu makubwa kabisa!" },
+          { "text": "Hatuna maneno kwa kuyaeleza;" },
+          { "text": "Pahali po pote tunayatambua," },
+          { "text": "Na yanazijaza dunia na mbingu." }
+        ]
+      },
+      {
+        "type": "verse",
+        "label": "Ubeti 4",
+        "lines": [
+          { "text": "Na vile viumbe tunavyoviona" },
+          { "text": "Vinashuhudia ukubwa wa Bwana;" },
+          { "text": "Musingi wa inchi ni tangu zamani," },
+          { "text": "Unasimamishwa imara milele" }
+        ]
+      }
+    ]
+  }
+]
